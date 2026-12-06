@@ -1,3 +1,21 @@
+//task 2
+console.log("name:Shimaa Emad Mohammed");
+console.log('\n');
+console.log("Monthly Goal:Learn JavaScript basic");
+console.log('\n');
+console.log("Date:December 6,2026");
+console.log('\n');
+console.log("Major:Engineering");
+console.log('\n');
+console.log("My first JavaScript code");
+console.log('\n');
+//alert
+alert("Welcome to my first JavaScript code");
+console.log('\n');
+prompt("Enter your name:");
+console.log('\n');
+
+//task
 console.log("Hello World Shimaa");
 let name='shimaa';
 let age=20;
