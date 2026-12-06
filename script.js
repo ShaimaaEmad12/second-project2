@@ -14,7 +14,17 @@ alert("Welcome to my first JavaScript code");
 console.log('\n');
 prompt("Enter your name:");
 console.log('\n');
-
+//task3
+//let,var,const
+cost nume="shimaa ";
+let age=20;
+let blance=1000;
+const isStudent=true;
+const major="Engineering";
+let city="Kafr El Dawwar";
+let score=95;
+var legacyNote="Old var example";
+const country="Egypt";
 //task
 console.log("Hello World Shimaa");
 let name='shimaa';
